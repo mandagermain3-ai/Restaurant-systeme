@@ -1,0 +1,114 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, and can be ignored.
+*.manifest
+*.spec
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+server/database.db
+*.db
+
+# Environment variables
+.env
+.env.*
+
+# Secrets
+credentials.json
+secrets.json
+
+# Generated QR templates / assets (optional)
+qr/qr_templates/
+assets/products/
+
+# PyCharm
+*.iml
+
+# node
+node_modules/
+
+# Zip files
+*.zip
+
+# Temporary files
+*.tmp
+*~
+
+# Coverage reports
+coverage/
+
+# Backup files
+*.bak
+
+# Ignore compiled icons
+*.ico
+
+# Keep this at the end to prevent accidental commits of large files
+
